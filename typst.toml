@@ -1,0 +1,7 @@
+[package]
+name = "gazprom-touying-theme"
+version = "0.1.0"
+entrypoint = "lib.typ"
+authors = ["hexqnt"]
+license = "MIT"
+description = "Неофициальный шаблон презентаций для ПАО «Газпром»"
